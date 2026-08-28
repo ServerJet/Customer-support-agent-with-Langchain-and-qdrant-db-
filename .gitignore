@@ -39,4 +39,4 @@ Thumbs.db
 *.log
 
 # --- Zip files ---
-.zip
+*.zip
