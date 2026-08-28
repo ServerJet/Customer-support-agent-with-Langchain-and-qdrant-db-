@@ -1,0 +1,24 @@
+fastapi
+uvicorn[standard]
+streamlit
+
+langchain
+langchain-core
+langchain-qdrant
+
+qdrant-client
+
+sqlalchemy
+pydantic
+pydantic-settings
+
+# Providers — init_chat_model / init_embeddings pick the right one
+# automatically at runtime based on chat_model_string / embedding_model_string
+# in .env. The two below match the .env.example defaults (Groq for chat,
+# Ollama for embeddings). Uncomment others if you switch providers.
+langchain-groq
+langchain-ollama
+# langchain-openai>=0.2.0
+# langchain-anthropic>=0.2.0
+
+python-dotenv

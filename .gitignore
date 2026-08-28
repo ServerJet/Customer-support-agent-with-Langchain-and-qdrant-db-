@@ -1,0 +1,42 @@
+# --- Environment variables (contains API keys -- never commit this) ---
+.env
+.env.local
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# --- Virtual environment ---
+.venv/
+venv/
+env/
+
+# --- SQLite database (generated locally, not source) ---
+*.db
+*.db-journal
+support_agent.db
+
+# --- Qdrant local/embedded vector store (generated locally, not source) ---
+qdrant_data/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Logs ---
+*.log
+
+# --- Zip files ---
+.zip
