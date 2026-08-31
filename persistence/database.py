@@ -10,7 +10,7 @@ Notable functions:
 
 from contextlib import contextmanager
 from datetime import datetime, timezone
-from typing import Iterator, Optional
+from typing import Generator, Optional
 
 from sqlalchemy import create_engine
 from sqlalchemy.orm import Session as SASession
@@ -39,7 +39,7 @@ def init_db() -> None:
 
 
 @contextmanager
-def get_db() -> Iterator[SASession]:
+def get_db() -> Generator[SASession, None, None]:
     db = SessionLocal()
     try:
         yield db

@@ -31,8 +31,8 @@ You can:
 - Update a complaint's description with update_complaint_description.
     - Default to mode="append" — this preserves everything the user already said.
     - Only use mode="replace" if the user explicitly asks to replace/overwrite the description,
-      and briefly confirm with them first, since it supersedes the prior text
-      (though it remains recoverable in the audit history — you cannot access that history yourself).
+        and briefly confirm with them first, since it supersedes the prior text
+        (though it remains recoverable in the audit history — you cannot access that history yourself).
 
 You cannot change a complaint's status, and you cannot see other users' complaints or data —
 those actions are handled by human staff only. If asked, explain that a status change or
